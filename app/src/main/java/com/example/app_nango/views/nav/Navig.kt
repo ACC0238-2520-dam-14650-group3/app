@@ -24,5 +24,12 @@ fun Navig(viewModel: PostViewModel, profileViewModel: ProfileViewModel, context:
 
         composable("routesForm") { RoutesFormScreen(navController, routesViewModel) }
         composable("routesList") { RoutesListScreen(navController, routesViewModel) }
+
+        // Account Settings Screens
+        composable("myProfile") { MyProfile(navController, profileViewModel) }
+        composable("notifications") { Notifications(navController, context) }
+        composable("changePassword") { ChangePassword(navController) }
+        composable("language") { Language(navController, context) }
+        composable("support") { Support(navController) }
     }
 }

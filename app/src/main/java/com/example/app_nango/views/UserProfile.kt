@@ -125,7 +125,14 @@ fun UserProfile(navController: NavHostController, profileViewModel: ProfileViewM
                     .fillMaxWidth()
                     .padding(vertical = 6.dp)
                     .clickable {
-                        if (option == "Sign Out") navController.navigate("login")
+                        when (option) {
+                            "My profile" -> navController.navigate("myProfile")
+                            "Language" -> navController.navigate("language")
+                            "Notification" -> navController.navigate("notifications")
+                            "Change Password" -> navController.navigate("changePassword")
+                            "Support" -> navController.navigate("support")
+                            "Sign Out" -> navController.navigate("login")
+                        }
                     },
                 shape = RoundedCornerShape(12.dp),
                 colors = CardDefaults.cardColors(containerColor = Color.White)

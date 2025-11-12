@@ -11,8 +11,6 @@ import com.example.app_nango.modelo.dao.PostDAO
 
 abstract class AppDataBase: RoomDatabase (){
 
-
-
     abstract fun postDao(): PostDAO
 
     companion object{
