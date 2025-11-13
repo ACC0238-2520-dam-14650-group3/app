@@ -126,6 +126,7 @@ fun UserProfile(navController: NavHostController, profileViewModel: ProfileViewM
                     .padding(vertical = 6.dp)
                     .clickable {
                         if (option == "Sign Out") navController.navigate("login")
+                        if (option == "Language") navController.navigate("language")
                     },
                 shape = RoundedCornerShape(12.dp),
                 colors = CardDefaults.cardColors(containerColor = Color.White)

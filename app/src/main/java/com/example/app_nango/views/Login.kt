@@ -53,6 +53,17 @@ fun Login(navController: NavHostController) {
                 value = email,
                 onValueChange = { email = it },
                 label = { Text("Enter your email") },
+                colors = TextFieldDefaults.colors (
+                    focusedTextColor = Color.Black,              // texto escrito
+                    unfocusedTextColor = Color.Black,
+                    focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                    unfocusedLabelColor = Color(0xFF0F658D),
+                    focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                    unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                    cursorColor = Color(0xFF0F658D),             // color del cursor
+                    focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                    unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                ),
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top = 4.dp, bottom = 12.dp)
@@ -63,6 +74,17 @@ fun Login(navController: NavHostController) {
                 value = password,
                 onValueChange = { password = it },
                 label = { Text("Enter your password") },
+                colors = TextFieldDefaults.colors (
+                    focusedTextColor = Color.Black,              // texto escrito
+                    unfocusedTextColor = Color.Black,
+                    focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                    unfocusedLabelColor = Color(0xFF0F658D),
+                    focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                    unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                    cursorColor = Color(0xFF0F658D),             // color del cursor
+                    focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                    unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                ),
                 visualTransformation = PasswordVisualTransformation(),
                 modifier = Modifier
                     .fillMaxWidth()

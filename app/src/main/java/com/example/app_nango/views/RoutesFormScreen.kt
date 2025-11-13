@@ -22,6 +22,7 @@ import com.example.app_nango.viewmodel.RoutesViewModel
 
 @Composable
 fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesViewModel) {
+    var id by remember { mutableStateOf(0) }
     var startingPoint by remember { mutableStateOf("") }
     var destination by remember { mutableStateOf("") }
     var departureDate by remember { mutableStateOf("") }
@@ -60,6 +61,17 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                     value = startingPoint,
                     onValueChange = { startingPoint = it },
                     label = { Text("Enter your starting point") },
+                    colors = TextFieldDefaults.colors (
+                        focusedTextColor = Color.Black,              // texto escrito
+                        unfocusedTextColor = Color.Black,
+                        focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                        unfocusedLabelColor = Color(0xFF0F658D),
+                        focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                        unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                        cursorColor = Color(0xFF0F658D),             // color del cursor
+                        focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                        unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                    ),
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(top = 4.dp, bottom = 10.dp)
@@ -70,6 +82,17 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                     value = destination,
                     onValueChange = { destination = it },
                     label = { Text("Enter your destination") },
+                    colors = TextFieldDefaults.colors (
+                        focusedTextColor = Color.Black,              // texto escrito
+                        unfocusedTextColor = Color.Black,
+                        focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                        unfocusedLabelColor = Color(0xFF0F658D),
+                        focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                        unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                        cursorColor = Color(0xFF0F658D),             // color del cursor
+                        focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                        unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                    ),
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(top = 4.dp, bottom = 10.dp)
@@ -80,6 +103,17 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                     value = departureDate,
                     onValueChange = { departureDate = it },
                     label = { Text("Enter date (e.g. 24/05)") },
+                    colors = TextFieldDefaults.colors (
+                        focusedTextColor = Color.Black,              // texto escrito
+                        unfocusedTextColor = Color.Black,
+                        focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                        unfocusedLabelColor = Color(0xFF0F658D),
+                        focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                        unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                        cursorColor = Color(0xFF0F658D),             // color del cursor
+                        focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                        unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                    ),
                     leadingIcon = { Icon(Icons.Default.DateRange, contentDescription = null) },
                     modifier = Modifier
                         .fillMaxWidth()
@@ -91,6 +125,17 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                     value = departureTime,
                     onValueChange = { departureTime = it },
                     label = { Text("Enter time (e.g. 13:30)") },
+                    colors = TextFieldDefaults.colors (
+                        focusedTextColor = Color.Black,              // texto escrito
+                        unfocusedTextColor = Color.Black,
+                        focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                        unfocusedLabelColor = Color(0xFF0F658D),
+                        focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                        unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                        cursorColor = Color(0xFF0F658D),             // color del cursor
+                        focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                        unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                    ),
                     leadingIcon = { Icon(Icons.Default.DateRange, contentDescription = null) },
                     modifier = Modifier
                         .fillMaxWidth()
@@ -106,6 +151,17 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                         OutlinedTextField(
                             value = groupFare,
                             onValueChange = { groupFare = it },
+                            colors = TextFieldDefaults.colors (
+                                focusedTextColor = Color.Black,              // texto escrito
+                                unfocusedTextColor = Color.Black,
+                                focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                                unfocusedLabelColor = Color(0xFF0F658D),
+                                focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                                unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                                cursorColor = Color(0xFF0F658D),             // color del cursor
+                                focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                                unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                            ),
                             label = { Text("Enter fare (e.g. S/. 20)") },
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -118,6 +174,17 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                         OutlinedTextField(
                             value = availableSeats,
                             onValueChange = { availableSeats = it },
+                            colors = TextFieldDefaults.colors (
+                                focusedTextColor = Color.Black,              // texto escrito
+                                unfocusedTextColor = Color.Black,
+                                focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                                unfocusedLabelColor = Color(0xFF0F658D),
+                                focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                                unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                                cursorColor = Color(0xFF0F658D),             // color del cursor
+                                focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                                unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                            ),
                             label = { Text("Enter number of seats") },
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -140,6 +207,7 @@ fun RoutesFormScreen(navController: NavHostController, routesViewModel: RoutesVi
                 Button(
                     onClick = {
                         val route = RouteData(
+                            id,
                             startingPoint,
                             destination,
                             departureDate,

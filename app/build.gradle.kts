@@ -46,6 +46,14 @@ dependencies {
     // Retrofit
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation(libs.ui)
+    implementation(libs.ui.graphics)
+    implementation(libs.androidx.foundation.layout)
+    implementation(libs.material3)
+    implementation("androidx.compose.material:material-icons-extended:1.7.5")
+    implementation(libs.androidx.espresso.core)
+    implementation(libs.androidx.foundation)
+
 
 // Navigation Compose
     val nav_version = "2.9.4"

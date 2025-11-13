@@ -1,6 +1,7 @@
 package com.example.app_nango.views
 
 import android.content.Context
+import androidx.compose.material3.*
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -22,6 +23,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -71,6 +73,17 @@ fun Registro(navController: NavHostController) {
                 value = name,
                 onValueChange = { name = it },
                 label = { Text("Enter your name") },
+                colors = TextFieldDefaults.colors (
+                    focusedTextColor = Color.Black,              // texto escrito
+                    unfocusedTextColor = Color.Black,
+                    focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                    unfocusedLabelColor = Color(0xFF0F658D),
+                    focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                    unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                    cursorColor = Color(0xFF0F658D),             // color del cursor
+                    focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                    unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                ),
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top = 4.dp, bottom = 12.dp)
@@ -81,6 +94,17 @@ fun Registro(navController: NavHostController) {
                 value = lastName,
                 onValueChange = { lastName = it },
                 label = { Text("Enter your last name") },
+                colors = TextFieldDefaults.colors (
+                    focusedTextColor = Color.Black,              // texto escrito
+                    unfocusedTextColor = Color.Black,
+                    focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                    unfocusedLabelColor = Color(0xFF0F658D),
+                    focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                    unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                    cursorColor = Color(0xFF0F658D),             // color del cursor
+                    focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                    unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                ),
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top = 4.dp, bottom = 12.dp)
@@ -91,6 +115,17 @@ fun Registro(navController: NavHostController) {
                 value = email,
                 onValueChange = { email = it },
                 label = { Text("Enter your email") },
+                colors = TextFieldDefaults.colors (
+                    focusedTextColor = Color.Black,              // texto escrito
+                    unfocusedTextColor = Color.Black,
+                    focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                    unfocusedLabelColor = Color(0xFF0F658D),
+                    focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                    unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                    cursorColor = Color(0xFF0F658D),             // color del cursor
+                    focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                    unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                ),
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(top = 4.dp, bottom = 12.dp)
@@ -101,6 +136,17 @@ fun Registro(navController: NavHostController) {
                 value = password,
                 onValueChange = { password = it },
                 label = { Text("Enter your password") },
+                colors = TextFieldDefaults.colors (
+                    focusedTextColor = Color.Black,              // texto escrito
+                    unfocusedTextColor = Color.Black,
+                    focusedLabelColor = Color(0xFF0F658D),       // label (Enter your name)
+                    unfocusedLabelColor = Color(0xFF0F658D),
+                    focusedContainerColor = Color(0xFFF3ECE4),         // fondo blanco al enfocar
+                    unfocusedContainerColor = Color(0xFFF3ECE4),       // fondo blanco normal
+                    cursorColor = Color(0xFF0F658D),             // color del cursor
+                    focusedIndicatorColor = Color(0xFF0F658D),   // borde azul al enfocar
+                    unfocusedIndicatorColor = Color(0xFFB0BEC5)
+                ),
                 visualTransformation = PasswordVisualTransformation(),
                 modifier = Modifier
                     .fillMaxWidth()
