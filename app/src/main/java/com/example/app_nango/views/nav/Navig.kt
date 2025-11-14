@@ -19,6 +19,7 @@ import java.nio.charset.StandardCharsets
 
 @Composable
 fun Navig(viewModel: PostViewModel, profileViewModel: ProfileViewModel,
+          context: Context,
           routesViewModel: RoutesViewModel,
           requestsViewModel: RequestViewModel
           ) {
@@ -43,7 +44,6 @@ fun Navig(viewModel: PostViewModel, profileViewModel: ProfileViewModel,
             val frequency = backStackEntry.arguments?.getString("frequency") ?: ""
             CheckoutPlan(navController, title, price, frequency)
         }
-        composable("language") { Language(navController) }
         composable("requests") { RequestsScreen(navController, requestsViewModel) }
         composable("chatListScreen") { ChatListScreen(navController) }
 
@@ -61,5 +61,12 @@ fun Navig(viewModel: PostViewModel, profileViewModel: ProfileViewModel,
         }
 
         composable("historyScreen") { HistoryScreen(navController) }
+
+
+        composable("myProfile") { MyProfile(navController, profileViewModel) }
+        composable("notifications") { Notifications(navController, context) }
+        composable("changePassword") { ChangePassword(navController) }
+        composable("language") { Language(navController, context) }
+        composable("support") { Support(navController) }
     }
 }

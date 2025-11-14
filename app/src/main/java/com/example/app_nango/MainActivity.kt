@@ -27,7 +27,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             App_NangoTheme {
 
-                Navig(viewModel,profileViewModel,routesViewModel,requestViewModel)
+                Navig(viewModel,profileViewModel,this, routesViewModel,requestViewModel)
 
             }
         }
