@@ -17,6 +17,7 @@ import com.example.app_nango.R
 import com.example.app_nango.components.BottomBarHome
 import com.example.app_nango.components.OpenChat
 import com.example.app_nango.components.TopBarHome
+import com.example.app_nango.components.OpenCommentsButton
 
 // ===================================
 // 7. HOME
@@ -99,6 +100,7 @@ fun Home(navController: NavHostController) {
             }
 
             OpenChat(navController)
+            OpenCommentsButton(navController)
         }
     }
 }

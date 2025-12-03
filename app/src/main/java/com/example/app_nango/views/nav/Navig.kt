@@ -59,6 +59,7 @@ fun Navig(viewModel: PostViewModel, profileViewModel: ProfileViewModel,
             val profileImage = backStackEntry.arguments?.getInt("profileImage") ?: R.drawable.user1
             ChatScreen(navController, passengerName, profileImage)
         }
+        composable("commentsScreen") { CommentsScreen(navController) }
 
         composable("historyScreen") { HistoryScreen(navController) }
 

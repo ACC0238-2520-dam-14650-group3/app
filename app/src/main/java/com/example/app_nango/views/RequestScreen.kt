@@ -22,10 +22,12 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavHostController
 import com.example.app_nango.components.BottomBarHome
 import com.example.app_nango.components.OpenChat
+import com.example.app_nango.components.OpenCommentsButton
 import com.example.app_nango.components.RequestCard
 import com.example.app_nango.components.TopBarHome
 import com.example.app_nango.components.TopBarPlans
 import com.example.app_nango.viewmodel.RequestViewModel
+import com.example.app_nango.components.OpenCommentsButton
 import java.util.Calendar
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -302,6 +304,7 @@ fun RequestsScreen(navController: NavHostController, requestsViewModel: RequestV
 
             // --- Ícono de Chat (posicionado fijo en la esquina inferior derecha) ---
             OpenChat(navController)
+            OpenCommentsButton(navController)
         }
     }
 }
